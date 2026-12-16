@@ -1,5 +1,38 @@
 # Development Updates
 
+## 2026-12-16 — The first story slice (Milestone 4)
+
+The game now starts like a real game: a title screen, character creation, an opening cinematic, and a short story you can play from start to finish.
+
+- **Title screen and three save slots.** New game, load, settings and quit, all usable with keyboard and mouse or a controller.
+- **Character creation.** Name your character and pick body, skin tone, garb, the shape of the Meridian mark on your hand, and voice, or press Randomise.
+- **Opening cinematic.** The sun goes black over the old King's Road, a carter shouts to hide the children, and the Hollow Thralls on the road back away from the mark on your hand. Hold Space (A on controller) to skip it, and watch it again any time from the journal.
+- **Two quests.** The main quest, *Ash and Embers*, takes you to Cinderwatch, the burnt village of Thornfield and an old battlefield memorial. The side quest, *The Carter's Ring*, starts with Ilse, the carter's widow.
+- **Talking to people.** Voiced conversations with choices the story remembers, such as whether you show anyone the mark.
+- **Journal:** active quests, codex entries about the people and lore you meet, the cinematics you have seen, and saving.
+- **Music and sound.** Original music for the wilds and for Cinderwatch, and sound for the spells.
+- **A real Hollow Thrall.** The first enemy is no longer a mannequin: it is a rotting soldier in torn leather, with a bare skull and bony hands. It was modelled, rigged and textured with AI tools that run on our own machine, with new hands fitted and the clothes repainted afterwards.
+- **Tested by bots.** Automated bots play the whole slice with real key presses, once in third person and once in first person, from the title screen to the end card, fights and conversations included.
+
+![Character creation](screenshots/2026-12-16-character-creator.png)
+*Character creation. The name was typed by the test bot.*
+
+![The opening cinematic](screenshots/2026-12-16-opening-cinematic.png)
+*The opening cinematic.*
+
+![The Hollow Thrall up close](screenshots/2026-12-16-hollow-thrall.png)
+*The new Hollow Thrall.*
+
+![Thornfield](screenshots/2026-12-16-thornfield.png)
+*Thornfield after the fight.*
+
+![The journal](screenshots/2026-12-16-journal.png)
+*The journal: quests, codex, cinematics and saving.*
+
+Still placeholder: the player character and the other people are mannequins, the voices are temporary computer voices until we cast actors, and the places are grey blocks that show the layout before the real art goes in.
+
+**Next:** playtesting this slice by hand (how it feels with a controller, the fight balance, the voices), then the real look of the Ashen Kingdom.
+
 ## 2026-11-25 — First playable combat (Milestone 3)
 
 The first complete fight is in. You can pick up a weapon, fight an enemy that warns you before it strikes, block, parry, dodge, cast a spell, win or die, and save and load. All of it plays the same in first person and third person.
