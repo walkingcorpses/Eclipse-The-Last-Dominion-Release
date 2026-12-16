@@ -1,5 +1,34 @@
 # Development Updates
 
+## 2026-12-17 — Levels, gear, crafting, trade, a companion and a village to rebuild (Milestone 6)
+
+The game now has the systems an RPG lives on, and they all work together in one save.
+
+- **Experience and levels.** You earn experience by defeating enemies, finishing quest steps and finding new places. Each level gives a skill point.
+- **A skill web for six disciplines.** Knight, Berserker, Ranger, Mage, Assassin and Paladin each have their own branch, and there is no class to pick: spend points in any branch and mix them. Some skills need skills from other branches. You can reset all your points for free at a rest point.
+- **New weapons and armour.** A greatsword, a dagger, a hunting bow that fires arrows and a round shield for the off hand. Armour covers head, chest, hands, legs, feet and cloak, with two ring slots. Each piece adds defence (capped at 60%) and sometimes health, stamina or mana. The journal shows what each piece would change before you put it on.
+- **Gathering and crafting.** Mine ore, cut timber and pick emberleaf. Then use the forge, the alchemy table and the workbench to make ingots, swords, bows and healing potions. Smithing, alchemy and woodworking level up as you craft, and a skilled crafter makes fine or masterwork pieces.
+- **Trading.** Odo in Cinderwatch now buys and sells. Prices are shown up front and depend on how Cinderwatch sees you: friends pay less, and a hostile town won't trade with you at all. His stock fills back up after you rest.
+- **A companion: Ilse.** Return the carter's ring to his widow and she will travel with you. She follows you between regions, fights at your side, and goes back to Cinderwatch when you send her home.
+- **Rebuild Thornfield.** Once Thornfield is cleared it becomes your village. Spend gold and materials on a storage shed, a workshop, a farm plot, a goat pen and a palisade, and watch its people, security, supply and morale change. Resting moves the day on: the emberleaf crop ripens, the goats give milk, and building the workshop brings a trader to the village.
+- **Tested together.** One automated test plays a game that uses everything at once. It levels up from a quest, places and a fight, learns a skill, forges a sword, sells the spare to Odo, brings Ilse along, builds the farm, rests two nights and harvests. Then it saves, loads and checks that every system came back.
+
+![Thornfield rebuilt](screenshots/2026-12-17-m6-thornfield.png)
+*Thornfield with its first new buildings: the storage shed and workshop, with the farm plot on the left.*
+
+![Ilse in Thornfield](screenshots/2026-12-17-m6-ilse.png)
+*Ilse travelling with the player in Thornfield.*
+
+![The character page](screenshots/2026-12-17-m6-character.png)
+*The journal's character page: level, experience, professions, gear and the skill web.*
+
+![New gear in Cinderwatch](screenshots/2026-12-17-m6-armoury.png)
+*New gear laid out in Cinderwatch.*
+
+Still placeholder: buildings, stations and resource nodes are plain shapes, armour doesn't show on the body yet, and the bow and shield have stand-in models.
+
+**Next:** Milestone 7, building out the regions with real art and content.
+
 ## 2026-12-16 — A world that changes, a second region and the first boss (Milestone 5)
 
 The world now reacts to the story, you can walk into a second region, and the first dungeon ends with a boss fight.
