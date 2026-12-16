@@ -2,7 +2,7 @@
 
 *A single-player, dark-fantasy action RPG for PC, built in Unreal Engine 5.*
 
-> **Status: early development.** A short story slice is playable internally; nothing has been released. This repository holds public news and development updates only. It contains no game code or assets.
+> **Status: early development.** A short story slice, a second region and the first dungeon with a boss are playable internally; nothing has been released. This repository holds public news and development updates only. It contains no game code or assets.
 
 ---
 

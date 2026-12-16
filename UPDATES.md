@@ -1,5 +1,37 @@
 # Development Updates
 
+## 2026-12-16 — A world that changes, a second region and the first boss (Milestone 5)
+
+The world now reacts to the story, you can walk into a second region, and the first dungeon ends with a boss fight.
+
+- **The world follows the story.** Thornfield burns while the Thralls hold it. Clear them and the fires go out, and survivors set up camp among the ruins. Load a save and the village looks the way you left it.
+- **A second region: the edge of the Hollow Forest.** A path north out of Thornfield leads into a dark forest of dead trees. You walk through a gate and you are there, with everything you carry. Enemies you defeated stay defeated in both places, and saving and loading works in either region.
+- **A tougher kind of Thrall.** The Hollow Thrall Champion guards a clearing in the forest. It is bigger and harder-hitting, and it takes far more to bring down than an ordinary Thrall.
+- **The first dungeon: the crypt under the King's Memorial.** A stair beside the old battlefield memorial leads down past two guards to a burial hall.
+- **The first boss: the Hollow Warden.** The doors shut behind you and a boss health bar appears. The Warden fights harder twice as its health drops, and its warning glow changes colour each time. Defeat it and a sealed room opens, holding the Warden's Seal.
+- **Factions keep score.** Cinderwatch now remembers how you treat its people: giving the carter's ring back to his widow raises your standing there.
+- **Tested by bots.** A bot fights the Warden with real key presses. Other tests cross between regions, save and load in each, and check the world comes back the same. A streaming test runs the full length of the King's Road and found no stutter over 50 ms.
+- **Fixed:** lights in the earlier maps came out bluer than intended. Fires, torches and the dusk sky now have their proper warm colours.
+
+![Thornfield burning](screenshots/2026-12-16-m5-thornfield-burning.png)
+*Thornfield while the Thralls hold it.*
+
+![Thornfield cleared](screenshots/2026-12-16-m5-thornfield-camp.png)
+*The same spot after clearing it: the fires are out and survivors have made camp.*
+
+![The edge of the Hollow Forest](screenshots/2026-12-16-m5-hollow-forest.png)
+*Arriving at the edge of the Hollow Forest.*
+
+![The Hollow Warden](screenshots/2026-12-16-m5-hollow-warden.png)
+*The boss bar as the fight with the Hollow Warden begins.*
+
+![The reward room](screenshots/2026-12-16-m5-reward-room.png)
+*The Warden is down and the sealed room is open.*
+
+Still placeholder: the places are grey blocks that show the layout before the real art goes in, and the people are mannequins.
+
+**Next:** playtesting by hand (fight balance and how the boss feels), then the real look of the Ashen Kingdom.
+
 ## 2026-12-16 — The first story slice (Milestone 4)
 
 The game now starts like a real game: a title screen, character creation, an opening cinematic, and a short story you can play from start to finish.
