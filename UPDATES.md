@@ -1,5 +1,49 @@
 # Development Updates
 
+## 2026-12-17 — The Ashen Kingdom built out (Milestone 7)
+
+The first region is now a real place to explore, not grey blocks: new land, new buildings, five new places to find, new quests, new enemies, a second boss and a second dungeon.
+
+- **The land.** The Ashen Kingdom has been reshaped into valleys, hills and cliffs. The King's Road is cobbled, tracks of mud lead off it to every landmark, and the burnt ground around Thornfield and the Meridian scar is covered in ash. Moor grass and heather grow across the hills and move in the wind.
+- **Real buildings.** Cinderwatch now has stone walls, a gate, a keep tower and cottages. Thornfield's houses are burnt-out timber frames with fires still burning in them. The new buildings, walls, fences and rocks are our own models, made from individual stones and boards.
+- **Five new places.** The Broken Keep, the Greywatch tower, the beacon on Beacon Hill, the dead pool of Mournvale, and Houndsgate Hollow, a den under a rock shelf.
+- **The eclipse light.** Near the Meridian scar the daylight fades into a dark, blue-grey gloom, and it lifts again as you walk away.
+- **Four new side quests and three new people.** Corwin asks you to light the beacon, Hale sends you after the deserters at Greywatch, Wenna needs help at Mournvale's pool, and Odo wants what is in the Broken Keep's strongbox.
+- **New enemies.** Deserters led by a Captain, and a pack of Ash Hounds led by an Alpha.
+- **A second boss: Emberjaw.** A huge Ash Hound lives out in the open beyond the Meridian scar. It has a boss health bar and grows more dangerous as it weakens. Its hoard holds Emberjaw's Fang.
+- **A second dungeon: the Keep Undercroft.** A stair in the Broken Keep's courtyard leads down past guards to a portcullis. Find the winch handle in the side room to raise it. The Deserter Captain waits in the vault with a masterwork sword.
+- **Three hidden caches** for explorers to find.
+- **Climbing.** A ladder on Cinderwatch's north wall can be climbed up to the rampart and back down. Press Jump in front of a ledge between about half a metre and two metres high and you climb onto it instead of jumping. The climbing animations are our own.
+- **Tested.** Bots with real key presses play every quest to the end, with a save and load in the middle. One test runs through all ten places in the region in one go: the worst frame took 34 ms, and no frame took over 50 ms. Another saves in each of the ten places and loads it back, and checks that the world came back the same.
+
+![Cinderwatch](screenshots/2026-12-17-m7-cinderwatch.png)
+*Cinderwatch's gate and keep tower.*
+
+![The Broken Keep](screenshots/2026-12-17-m7-broken-keep.png)
+*The Broken Keep.*
+
+![Mournvale](screenshots/2026-12-17-m7-mournvale.png)
+*Mournvale's dead pool, ringed by cairns.*
+
+![The Meridian scar](screenshots/2026-12-17-m7-meridian-scar.png)
+*The eclipse gloom at the Meridian scar.*
+
+![Ash Hounds](screenshots/2026-12-17-m7-ash-hounds.png)
+*An Ash Hound pack at Houndsgate Hollow.*
+
+![Emberjaw](screenshots/2026-12-17-m7-emberjaw.png)
+*Emberjaw beyond the Meridian scar.*
+
+![The Keep Undercroft](screenshots/2026-12-17-m7-undercroft.png)
+*The raised portcullis in the Keep Undercroft.*
+
+![The rampart](screenshots/2026-12-17-m7-rampart.png)
+*Up the ladder, on Cinderwatch's rampart.*
+
+Still placeholder: the people are mannequins, the voices are stand-ins, and armour doesn't show on the body yet.
+
+**Next:** the next region.
+
 ## 2026-12-17 — Levels, gear, crafting, trade, a companion and a village to rebuild (Milestone 6)
 
 The game now has the systems an RPG lives on, and they all work together in one save.
