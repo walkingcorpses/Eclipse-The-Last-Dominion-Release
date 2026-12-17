@@ -1,5 +1,51 @@
 # Development Updates
 
+## 2026-12-17 — The Hollow Forest (Milestone 7, region 2)
+
+The second region is built out. North of Thornfield, the forest that was only an edge is now a whole region: an old wood with a village, ruins, a giant tree, a cave system and a choice that changes part of the forest.
+
+- **Nine places to find.** The Rootgate, the village of Mossfall, the Elder Oak, the Druid Circle, the Sunken Temple in its ravine, the Memory Glade, the Timber Guild's camp, the Blighted Stand and the mouth of the Fungal Caverns.
+- **A forest you can get lost in.** About fifteen hundred trees, with ferns, fallen logs and stumps under them, and glowing mushrooms in the dark places. The trees and plants are our own, made by code; the bark and ground surfaces come from our local image model.
+- **The main chapter, The Hollow Roots.** Find the Grove Wardens' village and their elder, Brannoc, and follow a memory to the Memory Glade. What you find there is the Echo Stone, and three groups want it: the Grove Wardens, the Timber Guild and the Pale Order. Whoever you give it to changes the Blighted Stand: the dead trees heal, are felled, or burn.
+- **Four side quests.** Tobin wants heartwood from the Elder Oak (cut it or spare it), Sefa wants the Druid Circle lit stone by stone, Rook's son Pip has wandered off after an echo, and Ysolde needs glowcaps for a fever.
+- **New enemies.** Thornback Wolves that hunt in a pack, led by Old Greymane, and the Rootbound, Thralls grown over with bark, led by a Rootbound Brute.
+- **A new dungeon and boss: the Fungal Caverns.** Cross a chasm on a root bridge, choke two spore vents to clear the way, and face the Sporemother. It has a boss health bar and gets more dangerous as it weakens.
+- **Climbing.** Climb onto the Elder Oak's root ledge and up a ladder to the Wardens' platform high on its trunk. There is a ladder up Mossfall's lookout too. And look closely at the back wall of the Sunken Temple.
+- **New materials and recipes.** Gather glowcaps, heartwood and amber resin, and craft glowcap draughts, a heartwood bow and an amber ring.
+- **Three hidden caches** for explorers to find.
+- **Tested.** Bots with real key presses play every quest to the end, with a save and load in the middle, and climb every climb. One test runs through all nine places in one go. The average frame took 9.6 ms, but one spot near the Timber Camp still takes up to 78 ms for a single frame in the development build. We'll check it again in the packaged build. Another test saves in each of the nine places and loads it back, and checks that the world came back the same.
+
+![The Elder Oak](screenshots/2026-12-17-m7-forest-elder-oak.png)
+*The Elder Oak.*
+
+![The Wardens' platform](screenshots/2026-12-17-m7-forest-oak-platform.png)
+*Up the ladder, on the Wardens' platform.*
+
+![The Sunken Temple](screenshots/2026-12-17-m7-forest-sunken-temple.png)
+*The Sunken Temple, and two of the Rootbound.*
+
+![The sanctum](screenshots/2026-12-17-m7-forest-vine-curtain.png)
+*The back of the temple's sanctum.*
+
+![The Druid Circle](screenshots/2026-12-17-m7-forest-druid-circle.png)
+*The Druid Circle.*
+
+![The Blighted Stand](screenshots/2026-12-17-m7-forest-blighted-stand.png)
+*The Blighted Stand, before the choice.*
+
+![Thornback Wolves](screenshots/2026-12-17-m7-forest-thornback-wolves.png)
+*Old Greymane's pack.*
+
+![The Fungal Caverns](screenshots/2026-12-17-m7-forest-caverns-mouth.png)
+*The mouth of the Fungal Caverns.*
+
+![The Sporemother](screenshots/2026-12-17-m7-forest-sporemother.png)
+*The Sporemother.*
+
+Still placeholder: the people are mannequins, the voices are stand-ins, the forest borrows the Ashen Kingdom's music, and the wolves use the Ash Hound's body for now.
+
+**Next:** the next region, Frostfall.
+
 ## 2026-12-17 — The Ashen Kingdom built out (Milestone 7)
 
 The first region is now a real place to explore, not grey blocks: new land, new buildings, five new places to find, new quests, new enemies, a second boss and a second dungeon.
